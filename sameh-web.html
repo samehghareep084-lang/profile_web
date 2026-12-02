@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الموقع الشخصي لسامح غريب شعبان — مصمم مواقع ويب مستقل.">
+  <title>سامح غريب شعبان | مصمم مواقع ويب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+:root{--bg:#0a0d12;--panel:#111720;--panel2:#151e29;--line:rgba(255,255,255,.09);--text:#f4f5f7;--muted:#9aa5b3;--accent:#c99b62;--accent2:#e2bd8c}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:"Cairo",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,90%);margin:auto}
+    .top-glow{position:absolute;inset:0 0 auto;height:650px;pointer-events:none;background:radial-gradient(ellipse at 20% 8%,rgba(201,155,98,.13),transparent 55%);z-index:-1}
+    header{height:86px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:rgba(10,13,18,.76);backdrop-filter:blur(16px);position:sticky;top:0;z-index:20}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-family:"DM Sans","Cairo",sans-serif;font-size:22px;font-weight:800;letter-spacing:.5px;direction:ltr}
+    .brand span{color:var(--accent)}
+    .nav-links{display:flex;align-items:center;gap:28px;color:#c1c8d1;font-size:14px}
+    .nav-links a:hover{color:var(--accent2)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:9px;padding:11px 20px;font-weight:700;font-size:14px;transition:.25s}
+    .nav-cta,.btn.primary{background:var(--accent);color:#17120d}
+    .nav-cta:hover,.btn.primary:hover{background:var(--accent2);transform:translateY(-2px)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:70px;padding:75px 0 90px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent2);font-size:13px;font-weight:700;letter-spacing:.5px;margin-bottom:20px}
+    .eyebrow:before{content:"";width:26px;height:1px;background:var(--accent)}
+    h1{font-size:clamp(38px,5vw,64px);line-height:1.3;font-weight:900;margin-bottom:20px}
+    h1 span{color:var(--accent2)}
+    .hero-copy{max-width:600px;color:var(--muted);font-size:16px;line-height:2.1;margin-bottom:30px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn.secondary{border:1px solid var(--line);color:#e4e8ed}
+    .btn.secondary:hover{border-color:var(--accent);color:var(--accent2)}
+    .hero-note{display:flex;gap:22px;margin-top:42px;color:var(--muted);font-size:12px}
+    .hero-note strong{display:block;color:var(--text);font-size:15px}
+    .portrait-wrap{position:relative;max-width:410px;margin:auto}
+    .portrait-frame{position:relative;padding:13px;border:1px solid rgba(201,155,98,.42);border-radius:22px;background:linear-gradient(145deg,rgba(201,155,98,.12),rgba(255,255,255,.015));transform:rotate(-2deg)}
+    .portrait-frame img{width:100%;display:block;border-radius:13px;aspect-ratio:4/5;object-fit:cover;object-position:center}
+    .portrait-tag{position:absolute;bottom:35px;left:-35px;background:#171e27;border:1px solid var(--line);border-radius:12px;padding:13px 18px;box-shadow:0 15px 45px #0008;transform:rotate(2deg)}
+    .portrait-tag small{display:block;color:var(--muted);font-size:11px}
+    .portrait-tag strong{font-size:14px;color:var(--accent2)}
+    section{padding:88px 0;border-top:1px solid var(--line)}
+    .section-head{margin-bottom:36px}
+    .section-kicker{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1px}
+    h2{font-size:clamp(27px,3vw,38px);font-weight:900;margin-top:7px}
+    .section-desc{color:var(--muted);max-width:650px;margin-top:9px;font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .info-card,.service-card,.project-card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:15px;padding:25px}
+    .info-card h3{font-size:16px;margin-bottom:10px}
+    .info-card p{color:var(--muted);font-size:14px}
+    .details{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:20px}
+    .detail{border-top:1px solid var(--line);padding-top:13px}
+    .detail small{display:block;color:var(--muted);font-size:11px}
+    .detail strong{font-size:14px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .service-card{padding:25px;transition:.25s}
+    .service-card:hover,.project-card:hover{transform:translateY(-5px);border-color:rgba(201,155,98,.45)}
+    .service-icon{width:47px;height:47px;display:grid;place-items:center;border-radius:12px;background:rgba(201,155,98,.12);color:var(--accent2);font-size:19px;margin-bottom:18px}
+    .service-card h3{font-size:16px;margin-bottom:8px}
+    .service-card p{font-size:13px;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project-card{padding:0;overflow:hidden;transition:.25s}
+    .project-visual{height:205px;background:linear-gradient(135deg,#1b2732,#111720);display:grid;place-items:center;position:relative;border-bottom:1px solid var(--line);overflow:hidden}
+    .project-visual:before,.project-visual:after{content:"";position:absolute;border:1px solid rgba(201,155,98,.18);border-radius:50%;width:230px;height:230px}
+    .project-visual:after{width:160px;height:160px}
+    .project-visual i{font-size:46px;color:var(--accent2);z-index:1}
+    .project-content{padding:21px 23px 24px}
+    .project-content h3{font-size:17px;margin-bottom:5px}
+    .project-content p{font-size:13px;color:var(--muted);min-height:52px}
+    .project-meta{display:flex;justify-content:space-between;align-items:center;margin-top:15px;color:var(--accent2);font-size:12px}
+    .project-meta span:last-child{color:var(--muted)}
+    .contact{background:linear-gradient(120deg,rgba(201,155,98,.10),rgba(17,23,32,.6));border:1px solid rgba(201,155,98,.2);border-radius:20px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .contact h2{font-size:29px}
+    .contact p{color:var(--muted);font-size:14px;margin-top:8px}
+    footer{padding:35px 0 25px;border-top:1px solid var(--line)}
+    .footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .socials{display:flex;gap:10px;direction:ltr}
+    .socials a{width:41px;height:41px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;color:#c5ccd5;transition:.2s}
+    .socials a:hover{color:var(--accent2);border-color:var(--accent)}
+    .copyright{font-size:11px;color:var(--muted);text-align:center;margin-top:24px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:50px;text-align:center;padding-top:60px}.hero-copy{margin-inline:auto}.hero-actions,.hero-note{justify-content:center}.portrait-wrap{width:min(78%,360px)}.nav-links{gap:13px}.nav-links a{font-size:12px}.nav-cta{display:none}.services{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){header{height:72px}.brand{font-size:18px}.nav-links{gap:10px}.nav-links a{font-size:11px}.nav-links a:nth-child(2){display:none}.hero{min-height:auto;padding:55px 0 70px}h1{font-size:39px}.hero-copy{font-size:14px}.hero-note{gap:14px}.portrait-tag{left:-15px}.about-grid,.services,.projects{grid-template-columns:1fr}.contact{padding:27px;display:block}.contact .btn{margin-top:20px}.footer-row{flex-direction:column}.socials{gap:8px}}
+
+
+header.scrolled{background:rgba(10,13,18,.94);box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.nav-links a.active{color:var(--accent2)}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.show{opacity:1;transform:none}
+.to-top{position:fixed;left:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);color:var(--accent2);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;z-index:30}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--accent);color:#17120d}
+</style>
+</head>
+<body>
+<div class="top-glow"></div>
+<header>
+  <nav class="container">
+    <a class="brand" href="#home">SAMEH<span>.</span></a>
+    <div class="nav-links">
+      <a href="#home">الرئيسية</a><a href="#about">من أنا</a><a href="#services">الخدمات</a><a href="#contact">تواصل</a>
+    </div>
+    <a class="nav-cta" href="#contact">ابدأ مشروعك <i class="fa-solid fa-arrow-left"></i></a>
+  </nav>
+</header>
+
+<main>
+  <section class="container hero" id="home" style="border:0">
+    <div>
+      <div class="eyebrow">مصمم مواقع ويب مستقل</div>
+      <h1>أحوّل أفكارك إلى<br><span>تجارب رقمية مميزة.</span></h1>
+      <p class="hero-copy">أنا سامح غريب شعبان، مصمم مواقع ويب مهتم ببناء مواقع عصرية تجمع بين التصميم الأنيق وسهولة الاستخدام. أساعد الأفراد وأصحاب المشاريع على تقديم أفكارهم وخدماتهم بصورة احترافية على الإنترنت.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#services">استكشف خدماتي <i class="fa-solid fa-arrow-left"></i></a>
+        <a class="btn secondary" href="#contact">تواصل معي</a>
+      </div>
+      <div class="hero-note">
+        <div><strong>Web Design</strong><span>تصميم وتطوير واجهات</span></div>
+        <div><strong>Freelancer</strong><span>عمل مستقل</span></div>
+      </div>
+    </div>
+    <div class="portrait-wrap">
+      <div class="portrait-frame">
+        <img src="images/me.jpg" alt="الصورة الشخصية لسامح غريب شعبان">
+      </div>
+      <div class="portrait-tag"><small>مرحباً، أنا</small><strong>سامح غريب شعبان</strong></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head"><div class="section-kicker">نبذة تعريفية</div><h2>من أنا؟</h2><p class="section-desc">شغوف بالتقنية والتصميم، وأسعى إلى تقديم حلول ويب عملية بتفاصيل واضحة وتجربة استخدام مريحة.</p></div>
+      <div class="about-grid">
+        <div class="info-card">
+          <h3>أصنع حضورك الرقمي باهتمام</h3>
+          <p>أهتم بتصميم صفحات ومواقع ويب متجاوبة مع مختلف الشاشات، مع التركيز على ترتيب المحتوى، وضوح الرسالة، وسهولة التنقل. أؤمن أن الموقع الجيد ليس مجرد شكل جميل، بل تجربة متكاملة تخدم هدف صاحب المشروع.</p>
+        </div>
+        <div class="info-card">
+          <h3>معلومات شخصية</h3>
+          <div class="details">
+            <div class="detail"><small>الاسم</small><strong>سامح غريب شعبان</strong></div>
+            <div class="detail"><small>الدراسة</small><strong>طالب — الصف الثاني بالبكالوريا</strong></div>
+            <div class="detail"><small>العمل</small><strong>عمل حر (Freelancer)</strong></div>
+            <div class="detail"><small>التخصص</small><strong>تصميم مواقع الويب</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head"><div class="section-kicker">ماذا أقدم؟</div><h2>خدماتي</h2><p class="section-desc">تصميمات تناسب احتياجك، وتساعدك على عرض فكرتك بشكل منظم واحترافي.</p></div>
+      <div class="services">
+        <article class="service-card"><div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div><h3>تصميم مواقع شخصية</h3><p>مواقع تعريفية تعرض هويتك ومهاراتك وأعمالك بطريقة أنيقة وواضحة.</p></article>
+        <article class="service-card"><div class="service-icon"><i class="fa-solid fa-store"></i></div><h3>مواقع المشاريع والأعمال</h3><p>صفحات تعريفية للمحال والخدمات والمشروعات الصغيرة لعرض المنتجات وطرق التواصل.</p></article>
+        <article class="service-card"><div class="service-icon"><i class="fa-solid fa-table-columns"></i></div><h3>واجهات وأدوات ويب</h3><p>واجهات لتنظيم المصروفات والمهام وجداول المذاكرة والعدادات والأدوات اليومية.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact">
+        <div><div class="section-kicker">لديك فكرة؟</div><h2>دعنا نصنع شيئاً مميزاً.</h2><p>إذا كنت تبحث عن موقع يعرض مشروعك أو ينظم خدماتك، يسعدني التواصل ومناقشة فكرتك.</p></div>
+        <a class="btn primary" href="https://wa.me/201271088349" target="_blank" rel="noopener">تواصل عبر واتساب <i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <a class="brand" href="#home">SAMEH<span>.</span></a>
+      <div class="socials">
+        <a href="https://www.facebook.com/share/1HAwJ5p3KL/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://wa.me/201271088349" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/sameh.ghareep" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@sameh.ghareep17" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 سامح غريب شعبان — جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+<script>
+const header = document.querySelector("header");
+const toTop = document.createElement("button");
+toTop.className = "to-top";
+toTop.setAttribute("aria-label", "رجوع لأول الصفحة");
+toTop.textContent = "↑";
+document.body.appendChild(toTop);
+
+toTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+window.addEventListener("scroll", () => {
+  header.classList.toggle("scrolled", window.scrollY > 40);
+  toTop.classList.toggle("show", window.scrollY > 500);
+});
+const links = document.querySelectorAll(".nav-links a");
+const sections = document.querySelectorAll("main section[id]");
+
+const sectionObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      links.forEach((a) => {
+        a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id);
+      });
+    }
+  });
+}, { rootMargin: "-45% 0px -50% 0px" });
+
+sections.forEach((s) => sectionObserver.observe(s));
+document.documentElement.classList.add("js");
+const items = document.querySelectorAll(".info-card, .service-card, .project-card, .section-head, .contact");
+items.forEach((el) => el.classList.add("reveal"));
+
+const revealObserver = new IntersectionObserver((entries, obs) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      obs.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+items.forEach((el) => revealObserver.observe(el));
+</script>
+</body>
+</html>
